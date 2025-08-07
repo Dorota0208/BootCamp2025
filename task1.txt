@@ -1,0 +1,15 @@
+Task 1 - Git & GitHub Setup
+
+- Zainstalowano Git z git-scm.com
+- Utworzono konto GitHub
+- Stworzono repozytorium prywatne: BootCamp2025
+- Dodano pliki README.md oraz brak licencji
+- Sklonowano repozytorium lokalnie
+- Utworzono i przełączono się na branch: development (bazujący na main)
+- Wprowadzono zmiany, commit i push do development
+- Ustalono workflow:
+  - Praca tylko na branchu development
+  - Zmiany pushowane i Pull Requesty do main
+  - Reviewerzy:
+    - Tomasz.Tchorzewski@gds.ey.com (tomtchorzewski-ey)
+    - Mieszko.Walerych@gds.ey.com (mieszko-ey)
