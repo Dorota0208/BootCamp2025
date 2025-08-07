@@ -1,7 +1,0 @@
-Task 3 - Udemy Self-Study
-
-Rozpoczęto kurs samodzielny na Udemy:
-"Become a Java Developer and Get the Job"
-
-Link do kursu:
-https://eylearning.udemy.com/course/become-a-java-developer-and-get-the-job/

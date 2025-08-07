@@ -1,6 +1,0 @@
-Task 2 - JDK & IDE Setup
-
-- Zainstalowano OpenJDK 17 oraz OpenJDK 21
-- Zainstalowano IntelliJ IDEA Community Edition
-- Zainstalowano Microsoft Visual Studio Code IDE
-- Zaimportowano prywatne repozytorium do IntelliJ IDEA i VSCode
